@@ -1,0 +1,9 @@
+build/
+.cache/
+.DS_Store
+
+# ROMs are copyrighted inputs and should stay local.
+*.gba
+*.sav
+*.srm
+
