@@ -7,3 +7,8 @@ build/
 *.sav
 *.srm
 
+# Regenerable reverse-engineering scratch output.
+data/derived/pointer_runs_*.json
+data/derived/ranked_pointer_runs_*.json
+data/derived/probe_*.json
+

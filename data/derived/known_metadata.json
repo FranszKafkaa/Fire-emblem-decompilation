@@ -1,0 +1,34 @@
+{
+  "rom": {
+    "target_id": "AE7E01 Rev.0",
+    "fnv1a64": "0xF1194373E24C9BF0"
+  },
+  "known_tables": [
+    {
+      "name": "engine_trig_sine_quarter_u12",
+      "offset": "0x0C5A48",
+      "address": "0x080C5A48",
+      "type": "u16_le",
+      "count": 64,
+      "file": "engine_trig_sine_quarter_u12.json"
+    },
+    {
+      "name": "engine_trig_cosine_quarter_u12",
+      "offset": "0x0C5AC8",
+      "address": "0x080C5AC8",
+      "type": "u16_le",
+      "count": 64,
+      "file": "engine_trig_cosine_quarter_u12.json"
+    }
+  ],
+  "candidate_ranges": [
+    {"name":"graphics_asset_table_12byte_candidates","offset":"0xB91588","address":"0x08B91588","entry_count":80,"classification":"slot0_lz77_slot1_tsa_slot2_palette_like"},
+    {"name":"linear_lz77_asset_list_ba2084","offset":"0xBA2084","address":"0x08BA2084","pointer_count":102,"classification":"linear_lz77_graphics_like"},
+    {"name":"mixed_asset_list_ba2264","offset":"0xBA2264","address":"0x08BA2264","pointer_count":99,"classification":"mixed_lz77_and_bgr555_like"},
+    {"name":"mixed_asset_list_ba49dc","offset":"0xBA49DC","address":"0x08BA49DC","pointer_count":99,"classification":"duplicate_or_alternate_mixed_lz77_and_bgr555_like"},
+    {"name":"linear_lz77_asset_list_ba29d8","offset":"0xBA29D8","address":"0x08BA29D8","pointer_count":88,"classification":"linear_lz77_graphics_like"},
+    {"name":"mixed_asset_list_bdb3d0","offset":"0xBDB3D0","address":"0x08BDB3D0","pointer_count":69,"classification":"mixed_graphics_palette_like"},
+    {"name":"mixed_asset_metadata_c9c9cc","offset":"0xC9C9CC","address":"0x08C9C9CC","pointer_count":246,"classification":"mixed_structured_asset_metadata_candidate"},
+    {"name":"fixed_record_index_b901b0","offset":"0xB901B0","address":"0x08B901B0","pointer_count":256,"classification":"index_to_0x48_byte_records"}
+  ]
+}

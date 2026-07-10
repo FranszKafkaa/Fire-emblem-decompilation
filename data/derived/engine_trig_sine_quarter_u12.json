@@ -1,0 +1,400 @@
+{
+  "rom": {
+    "target_id": "AE7E01 Rev.0",
+    "fnv1a64": "0xF1194373E24C9BF0"
+  },
+  "array": {
+    "name": "engine_trig_sine_quarter_u12",
+    "type": "u16_le",
+    "offset": "0x0C5A48",
+    "address": "0x080C5A48",
+    "count": 64,
+    "byte_length": 128
+  },
+  "values": [
+    {
+      "index": 0,
+      "offset": "0x0C5A48",
+      "hex": "0x0000",
+      "value": 0
+    },
+    {
+      "index": 1,
+      "offset": "0x0C5A4A",
+      "hex": "0x0064",
+      "value": 100
+    },
+    {
+      "index": 2,
+      "offset": "0x0C5A4C",
+      "hex": "0x00C8",
+      "value": 200
+    },
+    {
+      "index": 3,
+      "offset": "0x0C5A4E",
+      "hex": "0x012D",
+      "value": 301
+    },
+    {
+      "index": 4,
+      "offset": "0x0C5A50",
+      "hex": "0x0191",
+      "value": 401
+    },
+    {
+      "index": 5,
+      "offset": "0x0C5A52",
+      "hex": "0x01F5",
+      "value": 501
+    },
+    {
+      "index": 6,
+      "offset": "0x0C5A54",
+      "hex": "0x0259",
+      "value": 601
+    },
+    {
+      "index": 7,
+      "offset": "0x0C5A56",
+      "hex": "0x02BC",
+      "value": 700
+    },
+    {
+      "index": 8,
+      "offset": "0x0C5A58",
+      "hex": "0x031F",
+      "value": 799
+    },
+    {
+      "index": 9,
+      "offset": "0x0C5A5A",
+      "hex": "0x0381",
+      "value": 897
+    },
+    {
+      "index": 10,
+      "offset": "0x0C5A5C",
+      "hex": "0x03E3",
+      "value": 995
+    },
+    {
+      "index": 11,
+      "offset": "0x0C5A5E",
+      "hex": "0x0444",
+      "value": 1092
+    },
+    {
+      "index": 12,
+      "offset": "0x0C5A60",
+      "hex": "0x04A5",
+      "value": 1189
+    },
+    {
+      "index": 13,
+      "offset": "0x0C5A62",
+      "hex": "0x0504",
+      "value": 1284
+    },
+    {
+      "index": 14,
+      "offset": "0x0C5A64",
+      "hex": "0x0563",
+      "value": 1379
+    },
+    {
+      "index": 15,
+      "offset": "0x0C5A66",
+      "hex": "0x05C2",
+      "value": 1474
+    },
+    {
+      "index": 16,
+      "offset": "0x0C5A68",
+      "hex": "0x061F",
+      "value": 1567
+    },
+    {
+      "index": 17,
+      "offset": "0x0C5A6A",
+      "hex": "0x067B",
+      "value": 1659
+    },
+    {
+      "index": 18,
+      "offset": "0x0C5A6C",
+      "hex": "0x06D7",
+      "value": 1751
+    },
+    {
+      "index": 19,
+      "offset": "0x0C5A6E",
+      "hex": "0x0731",
+      "value": 1841
+    },
+    {
+      "index": 20,
+      "offset": "0x0C5A70",
+      "hex": "0x078A",
+      "value": 1930
+    },
+    {
+      "index": 21,
+      "offset": "0x0C5A72",
+      "hex": "0x07E2",
+      "value": 2018
+    },
+    {
+      "index": 22,
+      "offset": "0x0C5A74",
+      "hex": "0x0839",
+      "value": 2105
+    },
+    {
+      "index": 23,
+      "offset": "0x0C5A76",
+      "hex": "0x088F",
+      "value": 2191
+    },
+    {
+      "index": 24,
+      "offset": "0x0C5A78",
+      "hex": "0x08E3",
+      "value": 2275
+    },
+    {
+      "index": 25,
+      "offset": "0x0C5A7A",
+      "hex": "0x0936",
+      "value": 2358
+    },
+    {
+      "index": 26,
+      "offset": "0x0C5A7C",
+      "hex": "0x0987",
+      "value": 2439
+    },
+    {
+      "index": 27,
+      "offset": "0x0C5A7E",
+      "hex": "0x09D7",
+      "value": 2519
+    },
+    {
+      "index": 28,
+      "offset": "0x0C5A80",
+      "hex": "0x0A26",
+      "value": 2598
+    },
+    {
+      "index": 29,
+      "offset": "0x0C5A82",
+      "hex": "0x0A73",
+      "value": 2675
+    },
+    {
+      "index": 30,
+      "offset": "0x0C5A84",
+      "hex": "0x0ABE",
+      "value": 2750
+    },
+    {
+      "index": 31,
+      "offset": "0x0C5A86",
+      "hex": "0x0B08",
+      "value": 2824
+    },
+    {
+      "index": 32,
+      "offset": "0x0C5A88",
+      "hex": "0x0B50",
+      "value": 2896
+    },
+    {
+      "index": 33,
+      "offset": "0x0C5A8A",
+      "hex": "0x0B96",
+      "value": 2966
+    },
+    {
+      "index": 34,
+      "offset": "0x0C5A8C",
+      "hex": "0x0BDA",
+      "value": 3034
+    },
+    {
+      "index": 35,
+      "offset": "0x0C5A8E",
+      "hex": "0x0C1D",
+      "value": 3101
+    },
+    {
+      "index": 36,
+      "offset": "0x0C5A90",
+      "hex": "0x0C5E",
+      "value": 3166
+    },
+    {
+      "index": 37,
+      "offset": "0x0C5A92",
+      "hex": "0x0C9D",
+      "value": 3229
+    },
+    {
+      "index": 38,
+      "offset": "0x0C5A94",
+      "hex": "0x0CD9",
+      "value": 3289
+    },
+    {
+      "index": 39,
+      "offset": "0x0C5A96",
+      "hex": "0x0D14",
+      "value": 3348
+    },
+    {
+      "index": 40,
+      "offset": "0x0C5A98",
+      "hex": "0x0D4D",
+      "value": 3405
+    },
+    {
+      "index": 41,
+      "offset": "0x0C5A9A",
+      "hex": "0x0D84",
+      "value": 3460
+    },
+    {
+      "index": 42,
+      "offset": "0x0C5A9C",
+      "hex": "0x0DB9",
+      "value": 3513
+    },
+    {
+      "index": 43,
+      "offset": "0x0C5A9E",
+      "hex": "0x0DEB",
+      "value": 3563
+    },
+    {
+      "index": 44,
+      "offset": "0x0C5AA0",
+      "hex": "0x0E1C",
+      "value": 3612
+    },
+    {
+      "index": 45,
+      "offset": "0x0C5AA2",
+      "hex": "0x0E4A",
+      "value": 3658
+    },
+    {
+      "index": 46,
+      "offset": "0x0C5AA4",
+      "hex": "0x0E76",
+      "value": 3702
+    },
+    {
+      "index": 47,
+      "offset": "0x0C5AA6",
+      "hex": "0x0EA0",
+      "value": 3744
+    },
+    {
+      "index": 48,
+      "offset": "0x0C5AA8",
+      "hex": "0x0EC8",
+      "value": 3784
+    },
+    {
+      "index": 49,
+      "offset": "0x0C5AAA",
+      "hex": "0x0EED",
+      "value": 3821
+    },
+    {
+      "index": 50,
+      "offset": "0x0C5AAC",
+      "hex": "0x0F10",
+      "value": 3856
+    },
+    {
+      "index": 51,
+      "offset": "0x0C5AAE",
+      "hex": "0x0F31",
+      "value": 3889
+    },
+    {
+      "index": 52,
+      "offset": "0x0C5AB0",
+      "hex": "0x0F4F",
+      "value": 3919
+    },
+    {
+      "index": 53,
+      "offset": "0x0C5AB2",
+      "hex": "0x0F6B",
+      "value": 3947
+    },
+    {
+      "index": 54,
+      "offset": "0x0C5AB4",
+      "hex": "0x0F85",
+      "value": 3973
+    },
+    {
+      "index": 55,
+      "offset": "0x0C5AB6",
+      "hex": "0x0F9C",
+      "value": 3996
+    },
+    {
+      "index": 56,
+      "offset": "0x0C5AB8",
+      "hex": "0x0FB1",
+      "value": 4017
+    },
+    {
+      "index": 57,
+      "offset": "0x0C5ABA",
+      "hex": "0x0FC3",
+      "value": 4035
+    },
+    {
+      "index": 58,
+      "offset": "0x0C5ABC",
+      "hex": "0x0FD3",
+      "value": 4051
+    },
+    {
+      "index": 59,
+      "offset": "0x0C5ABE",
+      "hex": "0x0FE1",
+      "value": 4065
+    },
+    {
+      "index": 60,
+      "offset": "0x0C5AC0",
+      "hex": "0x0FEC",
+      "value": 4076
+    },
+    {
+      "index": 61,
+      "offset": "0x0C5AC2",
+      "hex": "0x0FF4",
+      "value": 4084
+    },
+    {
+      "index": 62,
+      "offset": "0x0C5AC4",
+      "hex": "0x0FFB",
+      "value": 4091
+    },
+    {
+      "index": 63,
+      "offset": "0x0C5AC6",
+      "hex": "0x0FFE",
+      "value": 4094
+    }
+  ]
+}

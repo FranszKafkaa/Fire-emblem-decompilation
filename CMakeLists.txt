@@ -14,6 +14,12 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 find_package(SDL2 REQUIRED CONFIG)
 
 add_library(fe_core
+    src/app_rom_workflow.cpp
+    src/engine_catalog.cpp
+    src/engine_combat.cpp
+    src/engine_metadata.cpp
+    src/engine_numeric_table.cpp
+    src/gba_lz77.cpp
     src/gba_rom.cpp
     src/gba_pointer_scan.cpp
 )
@@ -30,6 +36,7 @@ target_compile_options(fe_core
 )
 
 add_executable(fe_native
+    src/app_ui.cpp
     src/main.cpp
 )
 
@@ -53,4 +60,32 @@ add_executable(fe_extract
 
 target_link_libraries(fe_extract
     PRIVATE fe_core
+)
+
+enable_testing()
+
+add_executable(fe_engine_tests
+    tests/engine_combat_tests.cpp
+)
+
+target_link_libraries(fe_engine_tests
+    PRIVATE fe_core
+)
+
+add_test(NAME fe_engine_tests COMMAND fe_engine_tests)
+set_tests_properties(fe_engine_tests PROPERTIES
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}
+)
+
+add_executable(fe_app_tests
+    tests/app_workflow_tests.cpp
+)
+
+target_link_libraries(fe_app_tests
+    PRIVATE fe_core
+)
+
+add_test(NAME fe_app_tests COMMAND fe_app_tests)
+set_tests_properties(fe_app_tests PROPERTIES
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}
 )
